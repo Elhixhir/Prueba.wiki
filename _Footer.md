@@ -1,1 +1,3 @@
 ### Pueba
+### Instalacion
+[Instalacion](Instalacion)
