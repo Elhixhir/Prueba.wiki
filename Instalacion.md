@@ -1,2 +1,1 @@
 ### Instalacion
-[Instalacion](Instalacion)
