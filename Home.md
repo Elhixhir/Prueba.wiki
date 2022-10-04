@@ -1,3 +1,3 @@
-Welcome to the Prueba 
+Bienvenido a la seccion de prueba
 ### Instalacion
 [Instalacion](Instalacion)
